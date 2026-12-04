@@ -79,7 +79,7 @@ select {
   max-width: none;
   height: 100%;
   margin: 0;
-  padding: 0 12px;
+  padding: 0 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -168,19 +168,20 @@ select {
   border-color: var(--text-muted);
 }
 
-/* Main Shell with Medium-style Left Spacing */
+/* Main Shell calibrated to Medium's exact proportions */
 .container-main {
   width: 100%;
   max-width: 100%;
   margin: 0;
-  padding: 0 36px 0 265px;
+  padding: 0 clamp(36px, 5.5vw, 100px) 0 clamp(240px, 20vw, 400px);
 }
 
-/* Clean 2-Column Feed + Right Sidebar */
+/* Clean 2-Column Feed + Right Sidebar with Medium-style spacing */
 .home-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
-  gap: 48px;
+  grid-template-columns: minmax(0, 680px) 320px;
+  justify-content: space-between;
+  gap: 72px;
   align-items: start;
   padding-top: 28px;
   padding-bottom: 64px;
@@ -341,7 +342,7 @@ select {
   display: flex;
   flex-direction: column;
   gap: 32px;
-  padding-left: 32px;
+  padding-left: 44px;
   border-left: 1px solid var(--border-color);
 }
 
@@ -694,11 +695,18 @@ select {
   gap: 16px;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .container-main {
-    padding: 0 24px;
+    padding: 0 28px;
   }
 
+  .home-grid {
+    grid-template-columns: minmax(0, 1.7fr) 300px;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 960px) {
   .home-grid {
     grid-template-columns: 1fr;
     gap: 36px;
