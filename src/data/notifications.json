@@ -1,0 +1,16 @@
+[
+  {
+    "id": "notif-1",
+    "title": "New Tools & Workflow Guide Live",
+    "message": "Check out our latest software picks designed to keep your daily workflow fast and clutter-free.",
+    "createdAt": "Today",
+    "link": "/article/best-ai-productivity-tools-for-solopreneurs"
+  },
+  {
+    "id": "notif-2",
+    "title": "Minimalist SaaS Checklist Published",
+    "message": "See how to evaluate speed, export freedom, and real value before paying for any tool.",
+    "createdAt": "2d ago",
+    "link": "/article/how-to-evaluate-saas-software-before-paying"
+  }
+]

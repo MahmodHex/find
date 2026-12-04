@@ -1,0 +1,45 @@
+[
+  {
+    "id": "reclaim-ai",
+    "name": "Reclaim AI",
+    "tagline": "Smart calendar scheduling that automatically protects focus time for deep work.",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "affiliateUrl": "https://reclaim.ai/?ref=find",
+    "badge": "Editor's Pick",
+    "logoText": "R",
+    "accentColor": "#0f766e"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "tagline": "Ultra-realistic AI voice generator and text-to-speech studio for creators.",
+    "category": "AI & Automation",
+    "pricing": "Freemium",
+    "affiliateUrl": "https://elevenlabs.io/?ref=find",
+    "badge": "Top Rated",
+    "logoText": "II",
+    "accentColor": "#18181b"
+  },
+  {
+    "id": "castmagic",
+    "name": "Castmagic",
+    "tagline": "Turn long-form audio and video recordings into structured articles, notes, and social posts.",
+    "category": "Marketing",
+    "pricing": "Free Trial",
+    "affiliateUrl": "https://castmagic.io/?ref=find",
+    "badge": "Trending",
+    "logoText": "C",
+    "accentColor": "#4f46e5"
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "tagline": "Clean writing assistant for clarity, tone refinement, and error-free publishing.",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "affiliateUrl": "https://grammarly.com/?ref=find",
+    "logoText": "G",
+    "accentColor": "#15803d"
+  }
+]
