@@ -96,7 +96,7 @@ select {
 
 .brand-logo {
   font-family: var(--font-display);
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   font-weight: 800;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -130,7 +130,7 @@ select {
   border: none;
   background: transparent;
   color: var(--text-primary);
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   width: 100%;
   margin-left: 8px;
   outline: none;
@@ -140,7 +140,7 @@ select {
   display: flex;
   align-items: center;
   gap: 18px;
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   color: var(--text-secondary);
 }
 
@@ -183,7 +183,7 @@ select {
   justify-content: space-between;
   gap: 72px;
   align-items: start;
-  padding-top: 28px;
+  padding-top: 30px;
   padding-bottom: 64px;
 }
 
@@ -191,11 +191,11 @@ select {
 .tabs-bar {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 26px;
   border-bottom: 1px solid var(--border-color);
   overflow-x: auto;
   scrollbar-width: none;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .tabs-bar::-webkit-scrollbar {
@@ -206,8 +206,8 @@ select {
   position: relative;
   background: transparent;
   border: none;
-  padding: 12px 2px;
-  font-size: 0.86rem;
+  padding: 13px 2px;
+  font-size: 0.92rem;
   font-weight: 500;
   color: var(--text-muted);
   cursor: pointer;
@@ -233,13 +233,13 @@ select {
   background-color: var(--text-primary);
 }
 
-/* Post Card */
+/* Post Card - Medium-style Zoomed Typography & Spacing */
 .post-card {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 28px;
-  padding: 26px 0;
+  gap: 32px;
+  padding: 32px 0;
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -251,29 +251,30 @@ select {
 .post-meta-top {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.78rem;
+  gap: 9px;
+  font-size: 0.84rem;
   color: var(--text-muted);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .category-chip {
   background-color: var(--bg-subtle);
   color: var(--text-secondary);
-  padding: 2px 9px;
+  padding: 3px 10px;
   border-radius: 999px;
   font-weight: 500;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   border: 1px solid var(--border-color);
 }
 
 .post-title {
   font-family: var(--font-display);
-  font-size: 1.24rem;
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.26;
   color: var(--text-primary);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .post-title:hover {
@@ -281,42 +282,42 @@ select {
 }
 
 .post-subtitle {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--text-secondary);
-  line-height: 1.48;
+  line-height: 1.52;
   display: -webkit-box;
   line-clamp: 2;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .post-card-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  font-size: 0.78rem;
+  gap: 14px;
+  font-size: 0.84rem;
   color: var(--text-muted);
 }
 
 .post-stats-left {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 .action-inline-btn {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   background: transparent;
   border: none;
   color: var(--text-muted);
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   cursor: pointer;
-  padding: 4px 6px;
+  padding: 5px 7px;
   border-radius: 6px;
 }
 
@@ -327,12 +328,13 @@ select {
 }
 
 .post-thumb {
-  width: 148px;
-  height: 98px;
+  width: 164px;
+  height: 110px;
   object-fit: cover;
   border-radius: 4px;
   border: 1px solid var(--border-color);
   flex-shrink: 0;
+  margin-top: 6px;
 }
 
 /* Sidebar */
@@ -341,26 +343,26 @@ select {
   top: 84px;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 34px;
   padding-left: 44px;
   border-left: 1px solid var(--border-color);
 }
 
 .sidebar-section-title {
-  font-size: 0.9rem;
+  font-size: 0.96rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .pick-item {
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .pick-item-title {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.38;
   color: var(--text-primary);
   margin-top: 4px;
 }
@@ -373,8 +375,8 @@ select {
   border: 1px solid var(--border-color);
   background-color: var(--bg-card);
   border-radius: 10px;
-  padding: 14px;
-  margin-bottom: 12px;
+  padding: 15px;
+  margin-bottom: 14px;
 }
 
 .tool-mini-top {
@@ -390,7 +392,7 @@ select {
   height: 28px;
   border-radius: 7px;
   color: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
@@ -404,9 +406,9 @@ select {
   gap: 5px;
   background-color: var(--accent-primary);
   color: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  padding: 6px 11px;
+  padding: 6px 12px;
   border-radius: 999px;
   border: none;
   cursor: pointer;
@@ -426,8 +428,8 @@ select {
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-color);
   color: var(--text-secondary);
-  font-size: 0.78rem;
-  padding: 6px 12px;
+  font-size: 0.82rem;
+  padding: 7px 14px;
   border-radius: 999px;
   cursor: pointer;
 }
@@ -448,7 +450,7 @@ select {
 
 .article-h1 {
   font-family: var(--font-display);
-  font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+  font-size: clamp(1.95rem, 3.8vw, 2.65rem);
   line-height: 1.2;
   font-weight: 800;
   letter-spacing: -0.025em;
@@ -456,7 +458,7 @@ select {
 }
 
 .article-subtitle {
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   color: var(--text-secondary);
   margin-bottom: 20px;
 }
@@ -472,20 +474,20 @@ select {
 
 .article-body {
   font-family: var(--font-reading);
-  font-size: 1.2rem;
-  line-height: 1.78;
+  font-size: 1.25rem;
+  line-height: 1.8;
   color: var(--text-primary);
 }
 
 .article-body p {
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .article-body h2 {
   font-family: var(--font-display);
-  font-size: 1.45rem;
+  font-size: 1.5rem;
   line-height: 1.3;
-  margin: 34px 0 14px;
+  margin: 36px 0 14px;
   font-weight: 700;
 }
 
@@ -543,7 +545,7 @@ select {
   border: 1px solid var(--border-color);
   border-radius: 8px;
   padding: 10px 12px;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   margin-bottom: 10px;
 }
 
@@ -608,7 +610,7 @@ select {
   justify-content: space-between;
   padding: 10px 12px;
   border-radius: 8px;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
   background: transparent;
   border: none;
@@ -681,7 +683,7 @@ select {
   border-top: 1px solid var(--border-color);
   background-color: var(--bg-subtle);
   padding: 24px 36px;
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   color: var(--text-muted);
 }
 
@@ -739,7 +741,7 @@ select {
 
   .post-thumb {
     width: 100%;
-    height: 170px;
+    height: 185px;
   }
 
   .embedded-tool-box {
