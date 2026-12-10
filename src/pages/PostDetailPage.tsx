@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Bookmark, ThumbsUp, Share2, Check } from 'lucide-react';
 import { ToolBox } from '../components/ToolBox';
@@ -83,6 +83,10 @@ export function PostDetailPage({
 }: PostDetailPageProps) {
   const { slug } = useParams<{ slug: string }>();
   const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, [slug]);
 
   const post = useMemo(
     () => posts.find((item) => item.slug === slug) ?? posts[0],
